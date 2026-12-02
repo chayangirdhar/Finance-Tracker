@@ -1,0 +1,5 @@
+# Supabase Edge Function configuration
+# Disable gateway JWT verification for quick-expense because Apple Shortcuts
+# authenticates via the custom `x-api-key` header validated inside the function.
+[functions.quick-expense]
+verify_jwt = false
