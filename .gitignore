@@ -10,7 +10,7 @@ dist/
 *.swp
 *.swo
 *.agents
-
+*.temp
 # OS
 .DS_Store
 Thumbs.db
